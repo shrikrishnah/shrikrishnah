@@ -11,7 +11,7 @@
 
 ## 🧑‍💻 About Me
 
-I’m a third-year Information Science student at RNS Institute of Technology (CGPA: 9.47/10) :contentReference[oaicite:0]{index=0} with a strong focus on **cybersecurity, penetration testing, and network security**.  
+I’m a third-year Information Science student at RNS Institute of Technology (CGPA: 9.47/10)  with a strong focus on **cybersecurity, penetration testing, and network security**.  
 
 I have hands-on experience working with real-world tools and attack methodologies, including reconnaissance, vulnerability assessment, and basic exploitation techniques.
 
