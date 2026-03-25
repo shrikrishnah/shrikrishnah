@@ -1,7 +1,7 @@
 # 👋 Hi, I'm Shrikrishna Hegde
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=00F7FF&center=true&vCenter=true&width=600&lines=Cybersecurity+Enthusiast;Penetration+Testing+Learner;Network+Security+Explorer" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=00F7FF&center=true&vCenter=true&width=600&lines=Cybersecurity+Enthusiast;Web+Application+Pentesting;Network+Security+Learner" />
 </p>
 
 🎓 Information Science Engineering Student | 🔐 Cybersecurity Focus  
@@ -11,33 +11,40 @@
 
 ## 🧑‍💻 About Me
 
-I’m a third-year Information Science student at RNS Institute of Technology (CGPA: 9.47/10)  with a strong focus on **cybersecurity, penetration testing, and network security**.  
+I’m a third-year Information Science student at RNS Institute of Technology (CGPA: 9.47/10) with a strong focus on **cybersecurity, penetration testing, and network security**.  
 
-I have hands-on experience working with real-world tools and attack methodologies, including reconnaissance, vulnerability assessment, and basic exploitation techniques.
+I have hands-on experience in **web application pentesting, reconnaissance, and vulnerability assessment**, using industry-relevant tools and methodologies.
 
 ---
 
 ## 🔐 Cybersecurity Toolkit
 
-### 🛠️ Tools & Frameworks
-![Nmap](https://img.shields.io/badge/Nmap-004170?style=for-the-badge)
-![FFUF](https://img.shields.io/badge/FFUF-000000?style=for-the-badge)
-![SQLMap](https://img.shields.io/badge/SQLMap-CC2927?style=for-the-badge)
-![Metasploit](https://img.shields.io/badge/Metasploit-2E2E2E?style=for-the-badge)
-![Responder](https://img.shields.io/badge/Responder-6A5ACD?style=for-the-badge)
-![Hashcat](https://img.shields.io/badge/Hashcat-FF6F00?style=for-the-badge)
+### 🌐 Web Application Pentesting
+![Burp Suite](https://img.shields.io/badge/BurpSuite_Pro-FF6633?style=for-the-badge)
 ![Wapiti](https://img.shields.io/badge/Wapiti-228B22?style=for-the-badge)
-![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white)
+![WFuzz](https://img.shields.io/badge/WFuzz-000000?style=for-the-badge)
+![SQLMap](https://img.shields.io/badge/SQLMap-CC2927?style=for-the-badge)
 
 ---
 
-### 🌐 Recon & OSINT
-Shodan • Censys • Subdomain Enumeration • Network Scanning  
+### 🔎 Reconnaissance & Enumeration
+![Nmap](https://img.shields.io/badge/Nmap-004170?style=for-the-badge)
+![FFUF](https://img.shields.io/badge/FFUF-000000?style=for-the-badge)
+![theHarvester](https://img.shields.io/badge/theHarvester-4B0082?style=for-the-badge)
+
+Shodan • Censys • Subdomain Enumeration  
+
+---
+
+### 💣 Exploitation & Post-Exploitation
+![Metasploit](https://img.shields.io/badge/Metasploit-2E2E2E?style=for-the-badge)
+![Responder](https://img.shields.io/badge/Responder-6A5ACD?style=for-the-badge)
+![Hashcat](https://img.shields.io/badge/Hashcat-FF6F00?style=for-the-badge)
 
 ---
 
 ### 🖥️ Environment & Concepts
-Kali Linux • Linux CLI • Active Directory (Basics)  
+Kali Linux • Linux CLI • Active Directory (Basics) • Network Security  
 
 ---
 
@@ -45,11 +52,12 @@ Kali Linux • Linux CLI • Active Directory (Basics)
 
 ### 🔐 Cyber Security Analyst — Uptoskills *(Dec 2025 – Present)*
 - Led a team of **65 interns** ensuring structured execution and timely delivery  
-- Performed **reconnaissance & vulnerability assessments** using Nmap, FFUF, SQLMap  
-- Conducted basic exploitation using **Metasploit, Responder, Hashcat**  
-- Tested web applications using **Wapiti**  
-- Worked with **OSINT tools (Shodan, Censys)**  
-- Documented findings with remediation-focused security reports  
+- Performed **web application pentesting and vulnerability assessments**  
+- Used tools like **Burp Suite Pro, WFuzz, SQLMap, FFUF, and Wapiti**  
+- Conducted **reconnaissance & enumeration** using Nmap, theHarvester, Shodan, and Censys  
+- Performed basic exploitation using **Metasploit, Responder, and Hashcat**  
+- Gained exposure to **Active Directory environments (basics)**  
+- Documented vulnerabilities with clear remediation strategies  
 
 ---
 
@@ -77,8 +85,8 @@ Kali Linux • Linux CLI • Active Directory (Basics)
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight" height="160"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight" height="160"/>
+  <img src="https://github-readme-stats.vercel.app/api?username=shrikrishnah&show_icons=true&theme=tokyonight" height="160"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=shrikrishnah&layout=compact&theme=tokyonight" height="160"/>
 </p>
 
 ---
@@ -99,7 +107,7 @@ Kali Linux • Linux CLI • Active Directory (Basics)
   <a href="mailto:hegdekrishna43@gmail.com">
     <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
   </a>
-  <a href="https://linkedin.com/in/shrikrishna-s-hegde">
+  <a href="https://www.linkedin.com/in/shrikrishna-s-hegde/">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
   </a>
   <a href="https://github.com/shrikrishnah">
@@ -110,9 +118,9 @@ Kali Linux • Linux CLI • Active Directory (Basics)
 ---
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=YOUR_USERNAME&label=Profile+Views&color=0e75b6&style=flat" />
+  <img src="https://komarev.com/ghpvc/?username=shrikrishnah&label=Profile+Views&color=0e75b6&style=flat" />
 </p>
 
 ---
 
-⭐ *Focused on building skills in Cybersecurity & Ethical Hacking*
+⭐ *Focused on Cybersecurity, Ethical Hacking, and Real-World Pentesting*
