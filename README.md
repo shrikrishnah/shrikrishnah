@@ -6,7 +6,7 @@
 
 🎓 Information Science Engineering Student | 🔐 Cybersecurity Focus  
 📍 Bengaluru, India  
-
+Top2% @ TryHackMe
 ---
 
 ## 🧑‍💻 About Me
